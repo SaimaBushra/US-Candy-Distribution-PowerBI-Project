@@ -4,7 +4,7 @@
 
 ![Project Preview](Images/Project_GIF.gif)
 
-[View Live Power BI Dashboard](https://app.powerbi.com/view?r=eyJrIjoiNjA2ZjYxNjItZTRiOC00NjI3LTk5ZjMtNjljM2QwYjU3YTJhIiwidCI6IjAxMTAwNGI4LWNjYzQtNDVmZC1iYTcxLTk3MTVjOWQ4NjMzNyIsImMiOjEwfQ%3D%3D&pageName=ead28f778c2d31e30d46)
+[View Live Power BI Dashboard](https://app.powerbi.com/view?r=eyJrIjoiNjI4MGQ5ZGItNjBmOS00MTEwLWI3MmUtZDgxZDk0MGRhZTdjIiwidCI6IjAxMTAwNGI4LWNjYzQtNDVmZC1iYTcxLTk3MTVjOWQ4NjMzNyIsImMiOjEwfQ%3D%3D&pageName=ead28f778c2d31e30d46)
 
 
 
@@ -148,7 +148,7 @@ Period-over-period comparisons using SAMEPERIODLASTYEAR(), DATEADD(), and TOTALY
 ### 1.	Executive Summary
 The executive summary page provides a single-view health check of the entire business across 2021-2024, enabling senior stakeholders to capture the organization's performance at a glance.
 
-![Executive Summary Page](Images/Executive_Summary.png)
+![Executive Summary Page](Images/1Executive_Summary.png)
 
 #### KPIs 
 Surface total sales, total orders, total cost, gross profit, profit margin %, and orders growth, sales trend and gross profit trend at a glance, with previous month deltas on trend cards.
@@ -167,7 +167,7 @@ Shows Standard Class dominating at ~5,100 orders (~60% of volume), confirming a 
 ### 2.	Product Insights
 The product insights page drills below division-level summaries to individual product performance, enabling portfolio-level decisions on what to scale, reprice, or cut.
 
-![Product Insights Page](Images/Product_Insights.png)
+![Product Insights Page](Images/2Product_Insights.png)
 
 #### Top 5 / Bottom 5 Products by Total Sales
 Uses a bookmark toggle to switch between rankings within the same canvas space. Top 5 identifies revenue-generating priorities deserving shelf space and supply chain reliability. Bottom 5 flags discontinuation or repricing candidates; cross-referenced against margin % to distinguish genuinely weak products from high-volume low-margin ones.
@@ -189,7 +189,7 @@ Is the most strategically powerful visual in the dashboard. Products are plotted
 
 The geospatial page maps the physical distribution network; factory origins, customer states, and supply chain efficiency, translating geographic data into operational decisions.
 
-![Geospatial_and_Supply_Chain Page](Images/Geospatial_and_Supply_Chain.png)
+![Geospatial_and_Supply_Chain Page](Images/3Geospatial_and_Supply_Chain.png)
 
 #### Route Map 
 Visualizes factory-to-state supply corridors using the Route Map visual, with origin coordinates from dim_factories and state-centroid destinations derived from dim_USzips. Encodes division via legend; revealing which factories have the longest route to carry any division supply and which corridors are potentially misaligned geographically. Filtering by Division slicer isolates each product line's routing pattern, directly answering which divisions are being served from geographically inefficient factories.
@@ -208,7 +208,7 @@ Together these four visuals form a connected supply chain narrative, from physic
 
 The final page consolidates all analytical findings into a single decision-support view, moving from observation to action. It is designed for executives and strategic stakeholders who need conclusions, not charts.
 
-![Insights_and_Recommendations Page](Images/Insights_and_Recommendations.png)
+![Insights_and_Recommendations Page](Images/4Insights_and_Recommendations.png)
 
 #### KPI Insight Cards
 These lead the page with three headline findings requiring immediate attention:
